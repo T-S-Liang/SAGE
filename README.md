@@ -18,7 +18,7 @@ Han Wang<sup>1</sup>,
 Stefano Anzellotti<sup>2</sup>,
 [Yuan Yuan](https://yyuanad.github.io/)<sup>2*</sup>
 
-**Preprint 2026**
+**ICLR 2027**
 
 <sup>1</sup>The University of Hong Kong, <sup>2</sup>Boston College, <sup>3</sup>University of Virginia, <sup>4</sup>Harvard University
 
@@ -34,6 +34,7 @@ Stefano Anzellotti<sup>2</sup>,
 
 ## 📢 News
 
+- **[2026-Dec-17]** 🎉 Our paper has been accepted to **ICLR 2027**!
 - **[2026-Sep-30]** 📄 Our paper is available on [arXiv](https://arxiv.org/abs/2609.39635).
 
 <a name="code-release"></a>
@@ -119,13 +120,11 @@ More results, including interpolation and retinal OCT experiments, are available
 If you find SAGE useful in your research, please consider citing:
 
 ```bibtex
-@misc{liang2026sage,
+@inproceedings{liang2027sage,
   title={{SAGE}: Salient Factor Discovery and Generation with Visual Foundation Representations},
   author={Liang, Shuang and Liao, Lejun and Zhang, Shiyuan and Zhang, Max C. and Luo, Xiaolong and Wang, Han and Anzellotti, Stefano and Yuan, Yuan},
-  year={2026},
-  eprint={2609.39635},
-  archivePrefix={arXiv},
-  primaryClass={cs.CV},
+  booktitle={International Conference on Learning Representations (ICLR)},
+  year={2027},
   url={https://arxiv.org/abs/2609.39635}
 }
 ```
